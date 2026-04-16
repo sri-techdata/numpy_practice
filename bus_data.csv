@@ -1,0 +1,16 @@
+Bus_ID,Route,Driver_Name,Capacity,Passengers,Departure_Time,Arrival_Time
+B101,Route 1,Suresh,50,45,08:00,09:00
+B102,Route 2,Ravi,40,,08:30,09:30
+B103,Route 3,,60,55,09:00,10:15
+B104,Route 4,Mani,45,40,,10:00
+B105,Route 5,Kumar,50,48,10:30,
+B106,Route 6,Arun,,35,11:00,12:00
+B107,Route 7,Vijay,55,50,11:30,12:30
+B108,Route 8,,40,38,12:00,13:00
+B109,Route 9,Sathish,60,,12:30,13:45
+B110,Route 10,Ramesh,50,47,,14:00
+B111,Route 11,Ajith,45,42,13:30,14:30
+B112,Route 12,,50,46,14:00,
+B113,Route 13,Prakash,60,58,14:30,15:45
+B114,Route 14,Karthik,,52,15:00,16:00
+B115,Route 15,Surya,55,,15:30,16:30
